@@ -18,6 +18,6 @@ issues resolved:
 
 ALL
 
-1. Emil created his one!
+1. Emil created this one!
 1. Links there
 1. We can
