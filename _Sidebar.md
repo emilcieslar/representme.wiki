@@ -6,4 +6,4 @@
 
 
 [home]: https://github.com/emilcieslar/tangowithdjango/wiki
-[22Jan]: https://github.com/TeamCompSci/Spviz-app/wiki/Minutes-for-22-Jan
+[22Jan]: https://github.com/emilcieslar/tangowithdjango/wiki/Minutes-for-22-Jan
