@@ -6,9 +6,11 @@
  * [27 Jan][27Jan]
 * [Feedback on presentation][feedback]
 * [ERD][ERD]
+* [MoSCoW][MOSCOW]
 
 [home]: https://github.com/emilcieslar/tangowithdjango/wiki
 [22Jan]: https://github.com/emilcieslar/tangowithdjango/wiki/Minutes-for-22-Jan
 [27Jan]: https://github.com/emilcieslar/tangowithdjango/wiki/Minutes-for-27-Jan
 [feedback]: https://github.com/emilcieslar/tangowithdjango/wiki/feedback
 [ERD]: https://github.com/emilcieslar/tangowithdjango/wiki/ERD
+[MOSCOW]: https://github.com/emilcieslar/tangowithdjango/wiki/MOSCOW
