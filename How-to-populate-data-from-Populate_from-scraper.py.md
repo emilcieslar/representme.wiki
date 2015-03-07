@@ -1,5 +1,5 @@
 1. You need to install dateutil (with whatever works on your system, pip, easy-install... even get the package from some site and install it, I don't care)
-1. If you are not on windows, tough luck at the moment, I have all paths set up with \\. If you are on windows after emil pushes, tough luck, cause he has all paths set up with /. I'll change the paths to sth that works for everyone some time in the future 
+1. If you are not on windows, tough luck at the moment, I have all paths set up with \\. If you are on windows after emil pushes, tough luck, cause he has all paths set up with /. I'll change the paths to sth that works for everyone some time in the future (Emil: I didn't do the push for the original file so don't worry, it stayed the same)
 1. If it does not work and you have followed the workflow in the tutorial (which is not perfect, don't always trust the tutorial), send Cristina a print screen of your error.
 
 Suggestions for fixes:
