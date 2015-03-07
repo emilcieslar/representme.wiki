@@ -1,5 +1,6 @@
 # Index
 * [Home][home]
+* [Database][database]
 * Minutes for meetings: 
 (chronologically)
  * [22 Jan][22Jan]
@@ -16,3 +17,4 @@
 [feedback]: https://github.com/emilcieslar/tangowithdjango/wiki/feedback
 [ERD]: https://github.com/emilcieslar/tangowithdjango/wiki/ERD
 [MOSCOW]: https://github.com/emilcieslar/tangowithdjango/wiki/MOSCOW
+[Database]:  https://github.com/emilcieslar/tangowithdjango/wiki/Database
