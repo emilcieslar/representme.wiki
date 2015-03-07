@@ -15,6 +15,8 @@ Cristina
 
 **DO NOT MOVE STUFF AROUND!** if you really need data in your db and Cristina hasn't provided help do the following...
 
+***
+
 
 Populate_from scraper.py doesn't work properly until you make some changes.
 
